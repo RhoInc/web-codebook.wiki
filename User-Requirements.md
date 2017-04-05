@@ -12,7 +12,7 @@ Users can interact with a safety histogram in the following ways.
 ## Total Data Columns and Rows Shown
 Displayed under the row of filters, this statement provides the total number of data set columns shown in the codebook. The statement also displays the number of data set rows in integers as well as the percentage of rows to one decimal place. The total number of columns is static when the user manipulates the data, but the number of rows shown changes. In the default view, all row data is included in the codebook, or 100%. When filters are used, the data shown in the codebook is manipulated and the number of data set rows shown at the top of the page may increase or decrease, depending on the variable selected. 
 
-##Variable Metadata
+## Variable Metadata
 Metadata is provided for each variable in bold text. This metadata includes the variable's name, label, type, and (if applicable) format. Below the metadata are the number of non-missing values, the number of missing values, and the number of unique values. Continuous variables are summarized graphically using a combination histogram/boxplot. Continuous variables are also summarized tabularly using the mean, standard deviation, min, max, median, and quartiles.
 
 ## Pick a File Filter
@@ -21,7 +21,7 @@ This drop-down menu is used to filter the files available to use within the code
 ## Pick a Group Filter
 This drop-down menu is used to filter the data by a selected variable. One group variable can be selected at a time. The default group variable is set to none, but the default can be adjusted to any group upon the project team's request. Users can select any variable associated with the data file and may vary by data file. Selecting a group will display the file's data points by group.
 
-##Filter by Column Filters
+## Filter by Column Filters
 The chart can be configured to have any number of data filters. Each column provided in the data set can be loaded into a specified filter with a drop-down menu. These filters can be used to filter the data records captured in the codebook.
 
 ## Hover
