@@ -1,2 +1,4 @@
-## Home:
-Web-Codebook is a web application that enables to view .CSV files to histogram charts.A Web-Codebook is a report which provides information about the variables in a dataset. The information presented varies from one Web-codebook package to another, but Web-Codebooks typically contain information such as: the variable type, label, number of cases, each level of categorical variables, means, and other statistics for continuous variables.
+# Overview
+
+The web codebook is a javascript library that provides a summary of any 2-dimensional data table. The tool provides 2 views, a graphical display with one section per data column: 
+
