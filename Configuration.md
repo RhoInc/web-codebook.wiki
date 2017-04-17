@@ -47,7 +47,7 @@ Specifies whether the number of bins for each continuous variable should be calc
 
 **default:** `true`
 
-##settings.nBins
+## settings.nBins
 
 `number`
 
@@ -55,7 +55,7 @@ __Ignored when `settings.autobins` is set to true.__ Specifies the number of bin
 
 **default:** `100`
 
-##settings.levelSplit
+## settings.levelSplit
 
 `number`
 
