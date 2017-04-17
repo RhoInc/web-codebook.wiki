@@ -19,15 +19,15 @@ Specifies which data columns should be used to create filters. For example, `fil
 
 `number`
 
-When the no `filters` are specified by the user,  filters are created for all categorical variables with least 2 unique levels, but no more than than `setting.autofilter` unique levels. So, by default filters are created for categorical variables with 2-10 levels.
+__Ignored when `settings.filters` is specified__.When no `filters` are specified by the user,  filters are created for all categorical variables with least 2 unique levels, but no more than than `setting.autofilter` unique levels. So, by default filters are created for categorical variables with 2-10 levels.
 
 **default:** `10`
 
 ## settings.groups
 
-`array`
+`array` or `character`
 
-asd;nda
+Specifies with data columns should be included in the "group by" drop down. If no values are specified (as is the default), the dropdown is populated using the `autogroups` setting described below. 
 
 **default:** `[]`
 
@@ -35,7 +35,7 @@ asd;nda
 
 `number`
 
-automatically include categorical vars with 2-5 levels in the groups dropdown
+__Ignored when `settings.groups` is specified__. When no `groups` are specified by the user,  the group dropdown is populated with all categorical variables with least 2 unique levels, but no more than than `setting.autogroup` unique levels. So, by default, the group dropdown includes categorical variables with 2-10 levels.
 
 **default:** `5`
 
@@ -43,7 +43,7 @@ automatically include categorical vars with 2-5 levels in the groups dropdown
 
 `boolean`
 
-sadasdas
+Specifies whether the number of bins for each continuous variable should be calculated using the [Freedman-Diaconis rule](https://en.wikipedia.org/wiki/Freedman%E2%80%93Diaconis_rule) or whether a set number of bins should be used for all variables. 
 
 **default:** `true`
 
@@ -51,7 +51,7 @@ sadasdas
 
 `number`
 
-asdksadas
+__Ignored when `settings.autobins` is set to true.__ Specifies the number of bins used in each histogram. 
 
 **default:** `100`
 
@@ -59,7 +59,7 @@ asdksadas
 
 `number`
 
-cutpoint for # of levels to use levelPlot() renderer 
+Specifies the number of levels in a categorical variable above which the `charts.levelPlot` renderer should be used instead the `charts.barchart` renderer. 
 
 **default:** `5`
 
