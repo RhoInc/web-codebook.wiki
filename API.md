@@ -8,9 +8,20 @@ the webcodebook namespace represented as an object whose properties and methods 
 ## webcodebook.createCodebook(element, config)
 a factory to create a codebook.
 
-**returns:** [`codebook`](codebook)
+**returns:** `codebook` object
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `string` | CSS selector identifying the element in which to create the chart; defaults to `"body"` |
+| element | `string` | CSS selector identifying the element in which to create the codebook; defaults to `"body"` |
+| config | `object` | config object specifying all options for how the codebook is to appear and behave; see [Configuration](Configuration) |
+
+## webcodebook.createExplorer(element, config)
+a factory to create a codebook explorer. The codebook explorer allows users to pre-configure a UI element to toggle between codebooks for multiple data files. 
+
+**returns:** `explorer` object
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `string` | CSS selector identifying the element in which to create the explorer; defaults to `"body"` |
 | config | `object` | config object specifying all options for how the chart is to appear and behave; see [Configuration](Configuration) |
+
