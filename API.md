@@ -23,5 +23,16 @@ a factory to create a codebook explorer. The codebook explorer allows users to p
 | Param | Type | Description |
 | --- | --- | --- |
 | element | `string` | CSS selector identifying the element in which to create the explorer; defaults to `"body"` |
-| config | `object` | config object specifying all options for how the chart is to appear and behave; see [Configuration](Configuration) |
+| config | `object` | config object specifying all options for how the explorer is to appear and behave; see [Configuration](Configuration) |
 
+## webcodebook.charts
+an object containing references to the 3 custom chart types used in the web codebook.
+
+### charts.levelchart
+__coming soon__
+
+### charts.barchart
+__coming soon__
+
+### charts.histogram
+__coming soon__
