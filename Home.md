@@ -10,16 +10,16 @@ The user can also see a searchable, sortable data table:
 
 ## Background
 
-The web-codebook is inspired Frank Harrell's the excellent `summarize` method from the [hmisc R package](https://cran.r-project.org/web/packages/Hmisc/Hmisc.pdf) which creates concise data set summaries with minimal user configuration. Our goal was to create a web-based data summary that used the same general principles (concise data display, minimal configuration), but with added interactivity (filters, paneled displays, data listings) that is not possible in the static displays created by hmisc. 
+The web-codebook is inspired Frank Harrell's excellent `summarize` method from the [hmisc R package](https://cran.r-project.org/web/packages/Hmisc/Hmisc.pdf). `summarize` creates concise data summaries with minimal user configuration.  At Rho, Agustin Calatroni ([link](http://graphics.rhoworld.com/pubs/SCT2007_Calatroni.pdf)) and Shane Rosanbalm ([link](https://github.com/RhoInc/sas-codebook)) have created SAS data summary methods in recent years.  Our goal here is to create a web-based data summary that uses the same general principles (concise data display, minimal configuration), but with added interactivity (filters, paneled displays, data listings) that is not possible in the static displays created by hmisc or in SAS. 
 
 ## Typical Usage
-Generally speaking, no configurations is needed to create a web-codebook. Just [load a json data set]() and initialize the chart like so: 
+Generally speaking, no configuration is needed to create a web-codebook. Just [load a json data set](https://github.com/RhoInc/web-codebook/wiki/Data-Guidelines) and initialize the chart like so: 
 
 ```javascript
 webcodebook.createChart('#chartLocation', {}).init(data);
 ```
 
-See the [API]() and [configuration]() pages for more details about custom configurations. 
+See the [API](https://github.com/RhoInc/web-codebook/wiki/API) and [configuration](https://github.com/RhoInc/web-codebook/wiki/Configuration) pages for more details about custom configurations. 
 
 ## Example
-- [Basic Example](https://rhoinc.github.io/viz-library/examples/0008-safetyExplorer-default/ae-table/index.html)
+- [Basic Example](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
