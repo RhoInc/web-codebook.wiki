@@ -13,4 +13,4 @@ a factory to create a codebook.
 | Param | Type | Description |
 | --- | --- | --- |
 | element | `string` | CSS selector identifying the element in which to create the chart; defaults to `"body"` |
-| config | `object` | config object specifying all options for how the chart is to appear and behave; see [Chart Configuration](Chart-Configuration) |
+| config | `object` | config object specifying all options for how the chart is to appear and behave; see [Configuration](Configuration) |
