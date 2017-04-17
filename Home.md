@@ -1,8 +1,11 @@
 # Overview
 
-The web codebook is a javascript library that provides a summary of any 2-dimensional data table. The tool provides 2 views, a "codebook" providing a graphical data summary for each data column and a searchable, sortable data table.  
+The web codebook is a javascript library that provides a summary of any 2-dimensional data table with minimal user configuration. When the page loads, the user sees a "codebook" providing a graphical data summary for each data column:
 
-## Codebook view
+![Codebook - Charts](https://github.com/RhoInc/web-codebook/wiki/img/codebook_charts.png)
 
-## Data Table view
+The user can also see a searchable, sortable data table:  
+
+![Codebook - Table](https://github.com/RhoInc/web-codebook/wiki/img/codebook_data.png)
+
 
