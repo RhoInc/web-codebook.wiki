@@ -26,13 +26,11 @@ a factory to create a codebook explorer. The codebook explorer allows users to p
 | config | `object` | config object specifying all options for how the explorer is to appear and behave; see [Configuration](Configuration) |
 
 ## webcodebook.charts
-an object containing references to the 3 custom chart types used in the web codebook.
+An object containing references to the code used to create the 4 custom chart types used in the web codebook: 
 
-### charts.levelchart
-__coming soon__
+1. Horizontal Bar charts 
+2. Vertical Bar charts 
+3. Histogram/Box Plots  
+4. Dot Plots 
 
-### charts.barchart
-__coming soon__
-
-### charts.histogram
-__coming soon__
+The charts are all created using custom [webcharts](https://github.com/RhoInc/Webcharts) renderers. Each chart is a stand-alone webcharts `chart` object, and users could theoretically create stand-alone, customizable instances of these charts (outside of the context of a web-codebook), but that functionality is not fully supported or documented in the current release. 
