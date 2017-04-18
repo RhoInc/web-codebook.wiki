@@ -65,6 +65,3 @@ Specifies the number of levels in a categorical variable above which the `charts
 
 # Explorer
 __Coming soon__
-
-# Charts
-__Coming soon__
