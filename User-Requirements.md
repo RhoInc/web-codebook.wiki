@@ -1,4 +1,3 @@
-# User Requirements
 Users can interact with a safety histogram in the following ways.
 
 * See the codebook for a high level summary of the data set
