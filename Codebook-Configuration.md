@@ -1,4 +1,3 @@
-# Overview
 The most straightforward way to customize a codebook is by using a settings object whose properties describe the chart's behavior and appearance. Parameters for the `settings` object are described in detail below. All defaults can be over-written by users when creating a codebook. 
 
 # settings
