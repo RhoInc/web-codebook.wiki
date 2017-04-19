@@ -1,5 +1,3 @@
-# Overview
-
 The `webcodebook.createExplorer()` method is a simple method that allows users to use the web-codebook library on several  different data sets from a single web page. Parameters for the settings object are described in detail below. 
 
 # settings 
