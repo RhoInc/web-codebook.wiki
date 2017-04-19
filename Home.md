@@ -23,4 +23,6 @@ webcodebook.createChart('#chartLocation', {}).init(data);
 See the [API](https://github.com/RhoInc/web-codebook/wiki/API) and [configuration](https://github.com/RhoInc/web-codebook/wiki/Configuration) pages for more details about custom configurations. 
 
 ## Example
-- [Basic Example](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
+- [Default Codebook](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
+- [Customized Codebook]() _coming soon_
+- [Multi-file Explorer]() _coming soon_
