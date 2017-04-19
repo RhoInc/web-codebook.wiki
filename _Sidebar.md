@@ -8,7 +8,7 @@
 
 **Configuration**
 
-[Chart Configuration](Chart-Configuration)
+[Codebook Configuration](Codebook-Configuration)
 
 [Explorer Configuration](Explorer-Configuration)
 
