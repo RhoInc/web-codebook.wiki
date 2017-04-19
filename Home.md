@@ -1,6 +1,7 @@
 # Overview
 
-The web codebook is a javascript library that provides a summary of any 2-dimensional data table with minimal user configuration. [Click here for can a live demo](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html). When the page loads, the user sees a "codebook" providing a graphical data summary for each data column:
+The web codebook is a javascript library that provides a concise summary of every variable in a dataset. The codebook includes interactive features such as real-time filters and requires minimal user configuration.
+ [Click here for can a live demo](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html). When the page loads, the user sees a "codebook" providing a graphical data summary for each data column:
 
 ![Codebook - Charts](https://github.com/RhoInc/web-codebook/wiki/img/codebook_charts.png)
 
