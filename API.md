@@ -28,9 +28,9 @@ a factory to create a codebook explorer. The codebook explorer allows users to p
 ## webcodebook.charts
 An object containing references to the code used to create the 4 custom chart types used in the web codebook: 
 
-1. Horizontal Bar charts 
-2. Vertical Bar charts 
-3. Histogram/Box Plots  
-4. Dot Plots 
+1. Horizontal Bar charts - initialized with `src/charts/createHorizontalBars.js`
+2. Vertical Bar charts - initialized with `src/charts/createVerticalBars.js`
+3. Histogram/Box Plots - initialized with `src/charts/createHistogramBoxPlot.js`
+4. Dot Plots - initialized with `src/charts/createDotPlot.js`
 
-The charts are all created using custom [webcharts](https://github.com/RhoInc/Webcharts) renderers. Each chart is a stand-alone webcharts `chart` object, and users could theoretically create stand-alone, customizable instances of these charts (outside of the context of a web-codebook), but that functionality is not fully supported or documented in the current release. 
+The charts are all created using custom [webcharts](https://github.com/RhoInc/Webcharts) renderers. Once created, each chart is a stand-alone webcharts `chart` object that is bound to the `codebook` object. Users could theoretically create stand-alone, customizable instances of these charts outside of the context of a codebook, but that functionality is not fully supported or documented in the current release. 
