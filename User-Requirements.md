@@ -1,4 +1,4 @@
-Users can interact with a safety histogram in the following ways.
+Users can interact with a codebook in the following ways.
 
 * See the codebook for a high level summary of the data set
 * See the number of data columns and number and percentage of data rows displayed in the current view (updates with each user interaction)
