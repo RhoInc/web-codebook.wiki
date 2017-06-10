@@ -61,3 +61,14 @@ __Ignored when `settings.autobins` is set to true.__ Specifies the number of bin
 Specifies the number of levels in a categorical variable above which the vertical bar chart renderer should be used instead the horizontal bar chart renderer. 
 
 **default:** `5`
+
+## settings.controlVisibility
+
+`character`
+
+Added in v1.1. Sets control visibility, with the following valid options: 
+- `"visible"` - filters are visible, filter toggle is visible
+- `"minimized"` - filters are hidden, filted toggle is visible
+- `"hidden"` - filters are hidden, filter toggle is hidden (must be set by user when creating the codebook)
+
+**default:** `"visible"`
