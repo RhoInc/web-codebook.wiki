@@ -72,3 +72,21 @@ Added in v1.1. Sets control visibility, with the following valid options:
 - `"hidden"` - filters are hidden, filter toggle is hidden (must be set by user when creating the codebook)
 
 **default:** `"visible"`
+
+## settings.tabs
+
+`array` of `character`
+
+Added in v1.1. Sets tabs to be included in the codebook. Valid options are as follows (others are ignored):
+- `"codebook"`  
+- `"listing"` 
+
+**default:** `["codebook","listing"]`
+
+## settings.defaultTab
+
+`character`
+
+Added in v1.1. Specify which tab to be shown on initial load from values in `settings.tabs`.
+
+**default:** First value in `settings.tabs`. 
