@@ -95,6 +95,6 @@ Added in v1.1. Specify which tab to be shown on initial load from values in `set
 
 `array` of `variable`
 
-Added in v1.1. Specifies a list of variables for whom no summary rows, filters or group selections will be displayed. 
+Added in v1.1. Specifies a list of variables for whom no summary rows, filters or group selections will be displayed. Any variable names included in the array that are not found in the raw data will be silently ignored. 
 
 **default:** `[]`
