@@ -90,3 +90,11 @@ Added in v1.1. Sets tabs to be included in the codebook. Valid options are as fo
 Added in v1.1. Specify which tab to be shown on initial load from values in `settings.tabs`.
 
 **default:** First value in `settings.tabs`. 
+
+## settings.hiddenVariables
+
+`array` of `variable`
+
+Added in v1.1. Specifies a list of variables for whom no summary rows, filters or group selections will be displayed. 
+
+**default:** `[]`
