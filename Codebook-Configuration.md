@@ -80,8 +80,9 @@ Added in v1.1. Sets control visibility, with the following valid options:
 Added in v1.1. Sets tabs to be included in the codebook. Valid options are as follows (others are ignored):
 - `"codebook"`  
 - `"listing"` 
+- `"settings"`
 
-**default:** `["codebook","listing"]`
+**default:** `["codebook","listing","settings"]`
 
 ## settings.defaultTab
 
