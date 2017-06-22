@@ -20,7 +20,7 @@ Generally speaking, no configuration is needed to create a web-codebook. Just [l
 webcodebook.createChart('#chartLocation', {}).init(data);
 ```
 
-See the [API](https://github.com/RhoInc/web-codebook/wiki/API) and [configuration](https://github.com/RhoInc/web-codebook/wiki/Configuration) pages for more details about custom configurations. 
+See the [API](https://github.com/RhoInc/web-codebook/wiki/API) and [configuration](https://github.com/RhoInc/web-codebook/wiki/Codebook-Configuration) pages for more details about custom configurations. 
 
 ## Example
 - [Default Codebook](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
