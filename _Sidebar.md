@@ -6,8 +6,6 @@
 
 [**Data Guidelines**](Data-Guidelines) 
 
-**Configuration**
-
 [Codebook Configuration](Codebook-Configuration)
 
 [Explorer Configuration](Explorer-Configuration)
