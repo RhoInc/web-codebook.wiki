@@ -1,4 +1,4 @@
-The `webcodebook.createExplorer()` method is a method that adds a "Files" tab to the web-codebook, thereby allowing users to use the web-codebook library on several different data sets from a single web page. Parameters for the settings object are described in detail below. 
+After major updates in v1.2, the `webcodebook.createExplorer()` method now adds a "Files" tab to the web-codebook, thereby allowing users to use the web-codebook library on several different data sets from a single web page. Parameters for the settings object are described in detail below. 
 
 # settings 
 
