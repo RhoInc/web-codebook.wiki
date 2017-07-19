@@ -15,6 +15,21 @@ a factory to create a codebook.
 | element | `string` | CSS selector identifying the element in which to create the codebook; defaults to `"body"` |
 | config | `object` | config object specifying all options for how the codebook is to appear and behave; see [Configuration](Configuration) |
 
+## codebook.init(data)
+function to initialize a `codebook` for a given data object.
+
+| Param | Type | Description |
+| --- | --- | --- |
+| data | `object` | data object to be summarize; see [Data Guidelines](Data-Guidelines) |
+
+## codebook.on(event,function)
+function to add a callback to a `codebook`. Should be called before `codebook.init()`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| event | `string` | event specifying when the function should be run.  Valid events are "before" and "after"|
+| function | `function` | function to be called. Function's context (`this`) is the codebook object itself  |
+
 ## webcodebook.createExplorer(element, config)
 a factory to create a codebook explorer. The codebook explorer allows users to pre-configure a UI element to toggle between codebooks for multiple data files. 
 
