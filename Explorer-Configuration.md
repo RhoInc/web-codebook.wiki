@@ -1,4 +1,4 @@
-The `webcodebook.createExplorer()` method is a simple method that allows users to use the web-codebook library on several  different data sets from a single web page. Parameters for the settings object are described in detail below. 
+The `webcodebook.createExplorer()` method is a method that adds a "Files" tab to the web-codebook, thereby allowing users to use the web-codebook library on several different data sets from a single web page. Parameters for the settings object are described in detail below. 
 
 # settings 
 
@@ -6,35 +6,34 @@ The `webcodebook.createExplorer()` method is a simple method that allows users t
 
 an object passed to `webcodebook.createExplorer()` which controls the settings and appearance of the explorer.
 
-## settings.files
+## settings.files 
 
-`array` or `object`
+`array` of `objects` _required_
 
-An array of objects describing files and settings used to create `codebook` objects.
-
-**default:** none
-
-### files[].label
-
-`string`
-
-A brief description of the file used in the select dropdown. 
+An array of objects describing files and settings used to create `codebook` objects. Each file object must have a `path` and `settings` parameter as described below. Any other parameters in the object will be included as metadata in the listing created on the "Files" tab of the codebook. 
 
 **default:** none
 
 ### files[].path
 
-`string`
+`string` _required_
 
 The location of a csv file to be parsed using `d3.csv()` and then used to create a codebook.
 
 **default:** none
 
-### files[].settings
+### files[].settings 
 
 `object`
 
 A settings file appropriate for `webcodebook.createCodebook()`. See config documentation [here](https://github.com/RhoInc/web-codebook/wiki/Codebook-Configuration).
 
-**default:** none
+**default:** `{}`
  
+## settings.labelColumn
+
+`string`
+
+Specifies a property for objects in the `settings.files[]` array to be used as the label in listing on the "Files" tab. The label column is highlighted and triggers the creation of a new codebook for the given file when clicked. 
+
+**default:** `"path"`
