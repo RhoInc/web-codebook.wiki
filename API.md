@@ -23,7 +23,7 @@ function to initialize a `codebook` for a given data object.
 | data | `object` | data object to be summarize; see [Data Guidelines](Data-Guidelines) |
 
 ## codebook.on(event,function)
-function to add a callback to a `codebook`. Should be called before `codebook.init()`
+Added in v1.2. Function to add a callback to a `codebook`. Should be called before `codebook.init()`
 
 | Param | Type | Description |
 | --- | --- | --- |
