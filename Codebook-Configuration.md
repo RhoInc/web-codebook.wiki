@@ -6,6 +6,12 @@ The most straightforward way to customize a codebook is by using a settings obje
 
 an object passed to `webcodebook.createCodebook()` (or it's alias `webcodebook.createChart()`) which controls the settings and appearance of the output. 
 
+##settings.dataName
+
+`character`
+
+A short description of the data set used in the title section. Added in V1.2.
+
 ## settings.filters
 
 `array` or `character`
