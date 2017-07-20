@@ -37,3 +37,11 @@ A settings file appropriate for `webcodebook.createCodebook()`. See config docum
 Specifies a property for objects in the `settings.files[]` array to be used as the label in listing on the "Files" tab. The label column is highlighted and triggers the creation of a new codebook for the given file when clicked. 
 
 **default:** `"path"`
+
+## settings.ignoredColumns
+
+`array` of `strings`
+
+An array of column names that should *not* be shown in the listing on the "Files" tab. Note that system variables `["['settings', 'selected', 'event']` are automatically hidden. 
+
+**default:** `[]`
