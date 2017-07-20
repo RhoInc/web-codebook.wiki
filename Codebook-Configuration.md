@@ -12,6 +12,8 @@ an object passed to `webcodebook.createCodebook()` (or it's alias `webcodebook.c
 
 A short description of the data set used in the title section. Added in V1.2.
 
+**default:** `null`
+
 ## settings.filters
 
 `array` or `character`
