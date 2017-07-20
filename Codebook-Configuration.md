@@ -6,7 +6,7 @@ The most straightforward way to customize a codebook is by using a settings obje
 
 an object passed to `webcodebook.createCodebook()` (or it's alias `webcodebook.createChart()`) which controls the settings and appearance of the output. 
 
-##settings.dataName
+## settings.dataName
 
 `character`
 
