@@ -108,6 +108,24 @@ Added in v1.1. Specifies a list of variables for whom no summary rows, filters o
 
 **default:** `[]`
 
+## settings.meta
+
+`array` of `object`s
+
+Added in v1.2.0. Each object in the array provides metadata for the columns in the loaded data. `value_col` (required) and `label` (optional) have special meanings described below. All other key/value pairs are simply reported as provided in the "Meta" section header view on the "Summary Table" tab. 
+
+**default:** `[]`
+
+### meta[].value_col
+
+`string` __required__ 
+
+A string matching a column in the dataset. `meta` objects with no matching `data` column are ignored. 
+
+### meta[].label __optional__
+
+If a `label` parameter is provided, it is included in the `settings.variableLabels` array described below. Labels defined `settings.meta` can be overwritten by a second label is provided in `settings.variableLabels`. 
+
 ## settings.variableLabels
 
 `array` of `object`s
