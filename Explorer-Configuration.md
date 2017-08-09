@@ -45,3 +45,17 @@ Specifies a property for objects in the `settings.files[]` array to be used as t
 An array of column names that should *not* be shown in the listing on the "Files" tab. Note that system variables `["['settings', 'selected', 'event']` are automatically hidden. 
 
 **default:** `[]`
+
+## settings.meta
+
+`array` of `object`s
+
+Added in v1.2. Metadata objects passed to the codebook [`settings.meta` parameter](https://github.com/RhoInc/web-codebook/wiki/Codebook-Configuration#settingsmeta) by the explorer for the current file. Objects have the same expectation as the codebook with one additional custom parameter. 
+
+**default:** `[]`
+
+### meta[].file
+
+`string` __required__
+
+Parameter specifying the file for the metadata item matching `settings.files[config.labelColumn]`. 
