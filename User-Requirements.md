@@ -24,6 +24,7 @@ Users can interact with a codebook in the following ways.
   * View data in multiple pages using pagination
 * Update the codebook settings
   * Update filters and groups columns
+  * Add custom labels to variables
 * Update the codebook's data file
 
 ## Title
@@ -64,8 +65,8 @@ Users can implement settings in the object model that hides selected columns on 
 ## Highlighting
 Users can click on a bar to highlight that subset of the data. Once a bar is selected, the color of the bar will change from grey to orange. The codebook will also highlight that subset of data in all of the other charts in the codebook.  Once a bar has been highlighted, the number of records affected will be noted in controls title next to number of rows selected. Users can select multiple grey bars to highlight and add their values to the highlighted population. Selecting a bar with highlight will remove the highlight from that bar and all associated highlighted data. In addition to highlighting the selected data in the codebook, highlighted records will have an orange background in the data listing view and will be sorted to appear first in the data listing. Users can remove the highlight by selecting the "Clear Highlighting" button and the highlight will reset if the user selects a grouping variable, changes the file, or changes a setting in the codebook. 
 
-## Variable Header
-A title each variable is provided in bold text. The header also includes the drop-down option to view the stats, meta, and value details of a chart. Stats details include the number of non-missing values, the number of missing values, and the number of unique values for categorical variables. Continuous variables are summarized using the mean, standard deviation, min, max, median, and quartiles. Meta details include the variable type. Values details include the most frequent values for a given variable and the remaining number of values not displayed. Users can add labels for each variable name can also be added within the settings to display a user-defined label next to each variable name; these labels will also appear in the data listing tab when a user hovers over the variable name. Users can also define properties in the config.meta object to be shown in the header for the variable summary on the codebook page.
+## Variable Headers
+A title each variable is provided in bold text. The header also includes the drop-down option to view the stats, meta, and value details of a chart. Stats details include the number of non-missing values, the number of missing values, and the number of unique values for categorical variables. Continuous variables are summarized using the mean, standard deviation, min, max, median, and quartiles. Meta details include the variable type. Values details include the most frequent values for a given variable and the remaining number of values not displayed. Users can also define properties in the config.meta object to be shown in the header for the variable summary on the codebook page.
 
 ## Chart Displays
 Categorical variables will either be displayed as a horizontal or vertical bar chart. Categorical variables that contain 5 or fewer levels will be a horizontal bar chart and categorical variables with more than 5 levels will be rendered as a vertical bar chart. Continuous variables are summarized graphically using a combination histogram/boxplot. Charts can also include column metadata to the right of each vertical bar if the user chooses to include it.
@@ -105,6 +106,9 @@ The settings tab takes the user to another screen to view and edit the codebook 
  
 ### Update filter and group columns
 When the settings column is accessed, users can choose to add or remove columns from the codebook interface by checking or unchecking a box in a row with the column. Users can manipulate a column's ability to group by, filter by, or hide that variable.
+
+### Add Labels
+Users can add labels for each variable name can also be added within the settings to display a user-defined label next to each variable name; these labels will also appear in the data listing tab when a user hovers over the variable name.
 
 ## Files Tab
 The files table takes users to another screen to view files that can be loaded into the codebook. The tab shows a list of available files, and once a file is selected, a codebook is created for that file. The title, row count, and column count updates when a new file is selected.
