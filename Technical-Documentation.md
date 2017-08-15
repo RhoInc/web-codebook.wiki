@@ -147,7 +147,8 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that the "Summarize by" drop-down is working correctly for categorical variables and offers the options: "rate" and "frequency"
 * Confirm that the “Sort levels” drop down is working correctly for vertical bar charts and offers the options: “Alphabetical”, “Ascending”, and “Descending”
 * Confirm that a histogram chart renders for continuous variables
-Filters and Controls
+
+#### Filters and Controls
 * Confirm that all chart types are behaving as expected when using the “group by” control
 * Confirm that grouping by variables prompts the loading indicator to appear
 * Confirm that the "Display Type" drop-down is working correctly for horizontal bar charts when the user groups the data by a variable and offers the options: "Paneled (Bar Charts)" or "Grouped (Dot Plot)"
