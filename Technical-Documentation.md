@@ -167,7 +167,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that clicking the "Clear Highlighting" button removes all highlight functionality.
 * Confirm that filtering the data resets the highlight
 * Confirm that selecting a grouping variable resets the highlight
-*Confirm that changing a setting on the settings page resets the highlight
+* Confirm that changing a setting on the settings page resets the highlight
 
 ### Hover
 * Hover over a vertical bar to confirm it displays metadata (n and an additional variable)
