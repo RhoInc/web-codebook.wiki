@@ -174,8 +174,6 @@ The files table takes users to another screen to view files that can be loaded i
 * Hover over a horizontal bar to confirm it displays metadata (variable, n, percent, and number and line corresponding to difference from overall rate)
 * Hover over a grouped dot plot to confirm it displays metadata (variable, n, and percent)
 * Hover over a histogram to confirm it displays metadata (n and range)
-* Hover over one of the data values listed underneath a categorical variable name to confirm that the n is displayed
-* Hover over the "…" in a variable with continuous data to confirm that it displays the number of values not shown
 
 ### Data Listing
 * Confirm that the “Show All Charts” and “Hide All Charts” buttons are not available in the data listing
