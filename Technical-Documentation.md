@@ -3,21 +3,19 @@
 * See the codebook for a high level summary of the data set
 * View a title for the codebook along with total columns shown
 * Navigate to the codebook, data listing, and settings tabs
-* View controls header along with totals rows shown
+* View controls header along with total rows shown
 * Show/hide the codebook controls
 * Change the input on the group by filter and see an updated chart
   * Change display type on categorical grouped variables 
 * View a tab header that explains the tab's functionality
 * Show/hide all of the charts in the codebook
 * View a loading indicator when the system is processing input
-* Hide columns by default using a custom setting
 * Highlight a bar in a chart and see that subset of data highlighted in all charts 
 * View the metadata provided for each variable
 * Summarize categorical variables by rate or frequency
 * Sort levels on categorical variables with more than 5 levels
-* Change display type on categorical grouped variables 
 * Change the input on the data filters, and see an updated chart
-* Display metadata when hovering over a bar, histogram, dot plot, and data values
+* Display metadata when hovering over a bar, histogram, dot plot, box plot, and data values
 * View data listings
   * Search for a term
   * Sort the data listing by clicking on the column header
@@ -25,6 +23,7 @@
 * Update the codebook settings
   * Update filters and groups columns
   * Add custom labels to variables
+  * Hide columns by default 
 * Update the codebook's data file
 
 # Functional Specifications
