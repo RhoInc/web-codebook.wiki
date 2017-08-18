@@ -116,27 +116,27 @@ The files table takes users to another screen to view files that can be loaded i
 
 # Regression Tests
 ### Navigation
-* Confirm that the codebook has a title showing the name of the underlying data file
+* Confirm that the codebook has a title in the following format (myFileName Codebook) using the following settings: {"dataName":"myFileName"}
 * Confirm that the number and percentage of columns in the header is displaying correctly
 * Confirm that the codebook has the following navigation options: codebook, data listing, and settings
 * Confirm that using the following settings removes the navigation when fewer than 2 tabs are rendered: {"tabs":["codebook"]}
 
 ### Controls and Chart Headers
 * Confirm that the number and percentage of data rows displayed in the current view is working correctly by using a filter and noting a change in the number and percentage of rows shown
-* Confirm that selecting the Hide button to the right of "Codebook Controls" hides the controls menu
-* Confirm that selecting the Show button to the right of "Codebook Controls" shows the controls menu
+* Confirm that selecting the "Hide" button to the right of "Codebook Controls" hides the controls menu
+* Confirm that selecting the "Show" button to the right of "Codebook Controls" shows the controls menu
 * Confirm that there is a text explanation for the tab’s functionality 
 * Confirm that clicking “Show all charts” opens a chart for each variable
 * Confirm that clicking “Hide all charts” closes each variable’s chart
 
 ### Variable Metadata
-* Confirm that there is a drop-down for header details in the codebook header with the following options: Stats, Meta, Values, None
+* Confirm that there is a drop-down for header details in the codebook header with the following options: "Stats", "Meta", "Values", "None"
 * Confirm that selecting Stats as the header detail shows "N", "n", "Missing", and "Unique" for each categorical variable
 * Confirm that selecting Stats as the header detail show "N", "n", "Missing", "mean", "SD", and "median" for each continuous variable
-* Confirm that selecting Meta as the header detail shows the variable’s type 
-* Confirm that selecting Values shows the most frequent values in the data set
-* Confirm that selecting None removes the metadata from each variable
-* Confirm that there is a drop-down for header details in each row with the following options: Stats, Meta, Values, None and they work as expected
+* Confirm that selecting "Meta" as the header detail shows the variable’s type (categorical or continuous)  
+* Confirm that selecting "Values" shows the most frequent values in the data set
+* Confirm that selecting "None" removes the metadata from each variable
+* Confirm that there is a drop-down for header details in each row with the following options: "Stats", "Meta", "Values", "None" and they work as expected
 * Expand variable rows by clicking on the grey arrow beside the variable ID
 * Collapse variable rows by clicking on the grey arrow beside the variable ID
 * Confirm column metadata is displaying to the right of each bar using project 264
@@ -145,11 +145,11 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that horizontal bar charts are being displayed for categorical variables with 5 or fewer levels. Confirm that these charts display an x-axis
 * Confirm that vertical bar charts are being displayed for categorical variables with more than 5 levels. Confirm that these charts do not display an x-axis
 * Confirm that the "Summarize by" drop-down is working correctly for categorical variables and offers the options: "rate" and "frequency"
-* Confirm that the “Sort levels” drop down is working correctly for vertical bar charts and offers the options: “Alphabetical”, “Ascending”, and “Descending”
+* Confirm that the “Sort levels” drop-down is working correctly for vertical bar charts and offers the options: “Alphabetical”, “Ascending”, and “Descending”
 * Confirm that a histogram chart renders for continuous variables
 
 #### Filters and Controls
-* Confirm that all chart types are behaving as expected when using the “group by” control
+* Confirm that all chart types are behaving as expected when using the “Group by” control
 * Confirm that grouping by variables prompts the loading indicator to appear
 * Confirm that the "Display Type" drop-down is working correctly for horizontal bar charts when the user groups the data by a variable and offers the options: "Paneled (Bar Charts)" or "Grouped (Dot Plot)"
 * Change the input on the data filters, confirm the chart updates
@@ -168,6 +168,10 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that filtering the data resets the highlight
 * Confirm that selecting a grouping variable resets the highlight
 * Confirm that changing a setting on the settings page resets the highlight
+* Confirm that changing the value in the “Summarize by” drop-down for a chart does not remove the highlighting
+* Confirm that changing the value in the “Sort levels” drop-down for a chart does not remove the highlighting  
+* Confirm that changing the value in the “Header Details” drop-down for a chart or the set of charts does not remove the highlighting
+
 
 ### Hover
 * Hover over a vertical bar to confirm it displays metadata (n and an additional variable)
@@ -186,12 +190,12 @@ The files table takes users to another screen to view files that can be loaded i
 * Delete the entered value from the search bar and confirm that the data listing resets
 
 ### Settings Tab
-* Confirm that checking a box under “Hidden” within the “Settings” hides the data column by default in both the “Codebook” and “Data Listing” views
+* Confirm that checking a box under “Hide” within the “Settings” hides the data column by default in both the “Codebook” and “Data Listing” views.  This includes not displaying it as a filter or an option in the “Group by” drop-down
 * Confirm that checking a box under “Filter” within the “Settings” adds the column variable to the available filters
-* Confirm that checking a box under “Group” within the “Settings” adds the column variable to the list of options in the group by drop-down
-* Confirm that unchecking a box under “Hidden” within the “Settings” results in the data column being displayed again in both the “Codebook” and “Data Listing” views
+* Confirm that checking a box under “Group” within the “Settings” adds the column variable to the list of options in the “Group by” drop-down
+* Confirm that unchecking a box under “Hide” within the “Settings” results in the data column being displayed again in both the “Codebook” and “Data Listing” views
 * Confirm that unchecking a box under “Filter” within the “Settings” removes the column variable from the available filters
-* Confirm that unchecking a box under “Group” within the “Settings” removes the column variable from the list of options in the group by drop-down
+* Confirm that unchecking a box under “Group” within the “Settings” removes the column variable from the list of options in the “Group by” drop-down
 * Confirm that adding a label for a variable name displays a label next to the variable name in the codebook
 * Confirm that the label also appears in the data listing tab when hovering over the variable name 
 
