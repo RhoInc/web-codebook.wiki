@@ -131,8 +131,8 @@ The files table takes users to another screen to view files that can be loaded i
 
 ### Variable Metadata
 * Confirm that there is a drop-down for header details in the codebook header with the following options: "Stats", "Meta", "Values", "None"
-* Confirm that selecting Stats as the header detail shows "N", "n", "Missing", and "Unique" for each categorical variable
-* Confirm that selecting Stats as the header detail show "N", "n", "Missing", "mean", "SD", and "median" for each continuous variable
+* Confirm that selecting "Stats" as the header detail shows "N", "n", "Missing", and "Unique" for each categorical variable
+* Confirm that selecting "Stats" as the header detail shows "N", "n", "Missing", "mean", "SD", and "median" for each continuous variable
 * Confirm that selecting "Meta" as the header detail shows the variable’s type (categorical or continuous)  
 * Confirm that selecting "Values" shows the most frequent values in the data set
 * Confirm that selecting "None" removes the metadata from each variable
@@ -160,11 +160,11 @@ The files table takes users to another screen to view files that can be loaded i
 * Click on a bar to highlight a subset of the data in orange highlight
 * Confirm that highlighting prompts the loading indicator to appear
 * Confirm that the number of highlighted records is noted in the controls title next to the number of rows selected
-* Confirm that corresponding data to data in the selected bar should be drawn in all other bar charts. 
+* Confirm that corresponding data to data in the selected bar should be drawn in all other bar charts 
 * Clicking multiple bars should add new data to the subset of highlighted data
 * The rows for the highlighted records should have an orange background in the data listing view, and they should be shown first in the listing
 * Confirm that sorting the data listing works as expected 
-* Confirm that clicking the "Clear Highlighting" button removes all highlight functionality.
+* Confirm that clicking the "Clear Highlighting" button removes all highlight functionality
 * Confirm that filtering the data resets the highlight
 * Confirm that selecting a grouping variable resets the highlight
 * Confirm that changing a setting on the settings page resets the highlight
@@ -179,6 +179,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Hover over a grouped dot plot to confirm it displays metadata (variable, n, and percent)
 * Hover over a histogram to confirm it displays metadata (n and range)
 * Hover over a histogram's value metadata to confirm that the "..." displays the number of values shown
+* Hover over a box plot under a histogram to confirm it displays metadata (n, mean, SD, and/or quartile)
 
 ### Data Listing
 * Confirm that the “Show All Charts” and “Hide All Charts” buttons are not available in the data listing
