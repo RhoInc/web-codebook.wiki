@@ -163,7 +163,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that corresponding data to data in the selected bar should be drawn in all other bar charts 
 * Clicking multiple bars should add new data to the subset of highlighted data
 * The rows for the highlighted records should have an orange background in the data listing view, and they should be shown first in the listing
-* Confirm that sorting the data listing works as expected 
+* Confirm that clicking the column headers in the data listing view sorts the data as expected
 * Confirm that clicking the "Clear Highlighting" button removes all highlight functionality
 * Confirm that filtering the data resets the highlight
 * Confirm that selecting a grouping variable resets the highlight
