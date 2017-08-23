@@ -40,6 +40,9 @@ a factory to create a codebook explorer. The codebook explorer allows users to p
 | element | `string` | CSS selector identifying the element in which to create the explorer; defaults to `"body"` |
 | config | `object` | config object specifying all options for how the explorer is to appear and behave; see [Configuration](Configuration) |
 
+## explorer.addFiles(files)
+A function that adds additional files to an existing explorer. `files` should follow the guidelines specified [here](https://github.com/RhoInc/web-codebook/wiki/Explorer-Configuration#settingsfiles). Added in v1.3.
+
 ## webcodebook.charts
 An object containing references to the code used to create the 4 custom chart types used in the web codebook: 
 
