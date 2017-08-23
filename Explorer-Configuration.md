@@ -10,17 +10,10 @@ an object passed to `webcodebook.createExplorer()` which controls the settings a
 
 `array` of `objects` _required_
 
-An array of objects describing files and settings used to create `codebook` objects. Each file object must have a `path` and `settings` parameter as described below. Any other parameters in the object will be included as metadata in the listing created on the "Files" tab of the codebook. 
+An array of objects describing files and settings used to create `codebook` objects. Each file object must have a `settings` parameter and either a `path` or `json` parameter as described below. Any other parameters in the object will be included as metadata in the listing created on the "Files" tab of the codebook. 
 
 **default:** none
 
-### files[].path
-
-`string` _required_
-
-The location of a csv file to be parsed using `d3.csv()` and then used to create a codebook.
-
-**default:** none
 
 ### files[].settings 
 
@@ -29,7 +22,22 @@ The location of a csv file to be parsed using `d3.csv()` and then used to create
 A settings file appropriate for `webcodebook.createCodebook()`. See config documentation [here](https://github.com/RhoInc/web-codebook/wiki/Codebook-Configuration).
 
 **default:** `{}`
+### files[].path
+
+`string` 
+
+The location of a csv file to be parsed using `d3.csv()` and then used to create a codebook.
+
+**default:** none
+
+### files[].json 
  
+`array` of `object`
+
+JSON content for the file formatted as one object per row with one key per column (like the output of `d3.csv()`. If json content is provided, the `files[].path` is ignored. Added in v1.3. 
+
+**default:** `null`
+
 ## settings.labelColumn
 
 `string`
