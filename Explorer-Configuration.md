@@ -54,6 +54,23 @@ An array of column names that should *not* be shown in the listing on the "Files
 
 **default:** `[]`
 
+
+## settings.tableConfig
+
+`object`
+
+An valid [webcharts table configuration object](https://github.com/RhoInc/webcharts/wiki/Table-Configuration) that controls the appearance and features of the files listing. _Added in v1.2.1_
+
+**default:** 
+```
+{
+    sortable: false,
+    searchable: false,
+    pagination: false,
+    exportable: false
+  }
+```
+
 ## settings.meta
 
 `array` of `object`s
