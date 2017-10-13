@@ -74,10 +74,21 @@ Specifies the number of levels in a categorical variable above which the vertica
 
 `character`
 
-Added in v1.1. Sets control visibility, with the following valid options: 
+Added in v1.1. Sets control visibility on initial load, with the following valid options: 
 - `"visible"` - filters are visible, filter toggle is visible
-- `"minimized"` - filters are hidden, filted toggle is visible
+- `"minimized"` - filters are hidden, filter toggle is visible
 - `"hidden"` - filters are hidden, filter toggle is hidden (must be set by user when creating the codebook)
+
+**default:** `"visible"`
+
+## settings.chartVisibility
+
+`character`
+
+Added in v1.3. Sets visibility for codebook charts on initial load, with the following valid options: 
+- `"visible"` - charts are visible, chart toggle is visible
+- `"minimized"` - charts are hidden, chart toggle is visible
+- `"hidden"` - charts are hidden, chart toggle is hidden
 
 **default:** `"visible"`
 
