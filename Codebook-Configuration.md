@@ -102,7 +102,7 @@ Sets tabs to be included in the codebook. The simplest way to specify tabs is vi
 - `"settings"`
 - `"files"` (recommended use on in conjunction with [`explorer`](https://github.com/RhoInc/web-codebook/wiki/Explorer-Configuration) functionality)  
 
-Advanced users can specify an array of more complex objects to customize components of the tabs. The `key` parameter of the object should match the text string described above. Other object labels will overwrite the default behavior specified in [this file](https://github.com/RhoInc/web-codebook/blob/master/src/codebook/nav/availableTabs.js). For example, this array would show the codebook and settings tabs only, with a custom label for settings: `{"tabs":["codebook",{key:"settings", label:"Customize Settings"}]}`. 
+Alternatively, users can specify an array of objects to customize the `label` and `instructions` components of the tabs. The `key` parameter of the object should match the text string described above. Other object labels will overwrite the default behavior specified in [this file](https://github.com/RhoInc/web-codebook/blob/master/src/codebook/nav/availableTabs.js). For example, this array would show the codebook and settings tabs only, with a custom label for settings: `{"tabs":["codebook",{key:"settings", label:"Customize Settings"}]}`. 
 
 **default:** `["codebook","listing","settings"]`
 
