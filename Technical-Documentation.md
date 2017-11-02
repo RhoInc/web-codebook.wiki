@@ -125,11 +125,23 @@ Users can add labels for each variable name can also be added within the setting
 The files table takes users to another screen to view files that can be loaded into the codebook. The tab shows a list of available files, and once a file is selected, a codebook is created for that file. The title, row count, and column count updates when a new file is selected.
 
 # Regression Tests
+### Initial Load
+* Confirm that all charts are hidden as a default on initial load
+* Confirm that the following settings hide all charts on initial load: {"chartVisibility":"minimized"}
+* Confirm that the following settings show all charts on initial load: {"chartVisibility":"visible"}
+* Confirm that the following settings remove all charts on initial load: {"chartVisibility":"hidden"}
+
 ### Navigation
 * Confirm that the codebook has a title in the following format (myFileName Codebook) using the following settings: {"dataName":"myFileName"}
 * Confirm that the number and percentage of columns in the header is displaying correctly
-* Confirm that the codebook has the following navigation options: codebook, data listing, and settings
+* Confirm that the codebook has the following navigation options: codebook, data listing, chart maker, and settings
 * Confirm that using the following settings removes the navigation when fewer than 2 tabs are rendered: {"tabs":["codebook"]}
+* Confirm that using the following settings produces a tab with a custom label: {
+  "tabs":[
+    "codebook",
+    {"key":"settings","label":"Settingz","instructions":"Set!"}
+  ]
+}
 
 ### Controls and Chart Headers
 * Confirm that the number and percentage of data rows displayed in the current view is working correctly by using a filter and noting a change in the number and percentage of rows shown
@@ -162,17 +174,21 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that all chart types are behaving as expected when using the “Group by” control
 * Confirm that grouping by variables prompts the loading indicator to appear
 * Confirm that the "Display Type" drop-down is working correctly for horizontal bar charts when the user groups the data by a variable and offers the options: "Paneled (Bar Charts)" or "Grouped (Dot Plot)"
+* Confirm that the "Standardize axes across panels" checkbox appears for continuous variables when the user group the data by a variable
+* Confirm that when checkbox is clicked, all x- and y-axis should have the same range for all panels
+* Confirm that when checkbox is not clicked, x- and y-axis should vary to match the range for each individual panel
 * Change the input on the data filters, confirm the chart updates
 * Confirm that manipulating the filters prompts the loading indicator to appear
 * Confirm that an error message displays if you filter the data down to values that do not match any data points
 
 ### Highlighting
-* Click on a bar to highlight a subset of the data in orange highlight
+* Confirm that clicking on a bar highlights a subset of the data in orange highlight
 * Confirm that highlighting prompts the loading indicator to appear
 * Confirm that the number of highlighted records is noted in the controls title next to the number of rows selected
 * Confirm that corresponding data to data in the selected bar should be drawn in all other bar charts 
-* Clicking multiple bars should add new data to the subset of highlighted data
-* The rows for the highlighted records should have an orange background in the data listing view, and they should be shown first in the listing
+* Confirm that clicking multiple bars adds new data to the subset of highlighted data
+* Confirm that the rows for the highlighted records have an orange background in the data listing view and they are shown first in the listing
+* Confirm that the highlighted data points appear in scatter plots, horizontal, and vertical charts created in the chart maker tab
 * Confirm that clicking the column headers in the data listing view sorts the data as expected
 * Confirm that clicking the "Clear Highlighting" button removes all highlight functionality
 * Confirm that filtering the data resets the highlight
@@ -181,7 +197,6 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that changing the value in the “Summarize by” drop-down for a chart does not remove the highlighting
 * Confirm that changing the value in the “Sort levels” drop-down for a chart does not remove the highlighting  
 * Confirm that changing the value in the “Header Details” drop-down for a chart or the set of charts does not remove the highlighting
-
 
 ### Hover
 * Hover over a vertical bar to confirm it displays metadata (n and an additional variable)
@@ -199,6 +214,15 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm pagination is listed at the bottom of the page and the page links work
 * Type a value into the search box and confirm that the data listing updates
 * Delete the entered value from the search bar and confirm that the data listing resets
+
+### Chart Maker Tab
+* Confirm that selecting a categorical x-axis variable and a categorical y-axis variable renders a stacked bar chart and a legend
+* Confirm that selecting a categorical x-axis variable and a continuous y-axis variable renders a vertical dot plot
+* Confirm that selecting a continuous x-axis variable and a categorical y-axis variable renders a horizontal dot plot
+* Confirm that selecting a continuous x-axis variable and a continuous y-axis variable renders a scatter plot
+* Confirm that the filters are functional on all chart types in the tab
+* Confirm that grouping by a variable work as expected on all chart types in the tab
+* Confirm that the legend only appears when the user created a stacked bar chart    
 
 ### Settings Tab
 * Confirm that checking a box under “Hide” within the “Settings” hides the data column by default in both the “Codebook” and “Data Listing” views.  This includes not displaying it as a filter or an option in the “Group by” drop-down
