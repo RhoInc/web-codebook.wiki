@@ -2,16 +2,19 @@
 
 * See the codebook for a high level summary of the data set
 * View a title for the codebook along with total columns shown
-* Navigate to the codebook, data listing, and settings tabs
+* Navigate to the codebook, data listing, chart maker, and settings tabs
+* Create custom labels for tabs
 * View controls header along with total rows shown
 * Show/hide the codebook controls
 * Change the input on the group by filter and see an updated chart
   * Change display type on categorical grouped variables 
 * View a tab header that explains the tab's functionality
+* Select the type of metadata to appear in the header details for all charts and individual charts
 * Show/hide all of the charts in the codebook
 * View a loading indicator when the system is processing input
 * Highlight a bar in a chart and see that subset of data highlighted in all charts 
 * View the metadata provided for each variable
+* Turn off/on standard axes for continuous variables
 * Summarize categorical variables by rate or frequency
 * Sort levels on categorical variables with more than 5 levels
 * Change the input on the data filters, and see an updated chart
@@ -20,11 +23,13 @@
   * Search for a term
   * Sort the data listing by clicking on the column header
   * View data in multiple pages using pagination
+* Create custom charts comparing 2 variables from the raw data set
 * Update the codebook settings
   * Update filters and groups columns
   * Add custom labels to variables
   * Hide columns by default 
 * Update the codebook's data file
+
 
 # Functional Specifications
 ## Title
@@ -34,7 +39,7 @@ Above the navigation and controls is a header showing the name of the file in th
 The header also displays the number of columns being summarized in the codebook. This statement provides the total number of data set columns shown in the codebook in integers as well as percentages to one decimal place. In the default view, column data is included in the codebook, or 100%. When columns are hidden or unhidden by the user, the number of data set rows shown at the top of the page may increase or decrease, depending on the variable selected. 
 
 ## Navigation Tabs
-The codebook has navigation tabs so the user can access the codebook, data listing, and settings views. When less than 2 tabs are available to a user, the navigation tabs will be automatically hidden.
+The codebook has navigation tabs so the user can access the codebook, data listing, chart maker, and settings views. When less than 2 tabs are available to a user, the navigation tabs will be automatically hidden. Additional settings can be applied to create custom labels for the tabs in this chart.
 
 ## Controls Header
 The controls header is located at the top of the controls panel, underneath the navigation tabs. This header includes the title "Controls" to explain the content include below it.
@@ -51,10 +56,10 @@ Display Type:
 Another feature that categorical variables assume when the data is grouped is the ability to display the data as paneled bar charts or as grouped dot plots. This feature is available for all categorical variables with 5 or fewer levels. The default is set to show the data as a paneled bar chart.
 
 ## Tab Header
-The tab header is located directly below the controls and includes a text explanation of functionality of the given tab. This header also and introduces tab-specific controls, if applicable.
+The tab header is located directly below the controls and includes a text explanation of functionality of the given tab. This header also and introduces tab-specific controls, if applicable. 
  
 ### Show/Hide All Charts
-The "Show All Charts" and "Hide All Charts" buttons are located beneath the controls section in the codebook header. The "Show All Charts" button allows users to show all of the charts within the codebook on a single click and the "Hide All Charts" button allows users to hide all of the charts within the codebook on a single click. Charts can also be expanded or collapsed individually by clicking the grey arrow to the left of the variable name.
+The "Show All Charts" and "Hide All Charts" buttons are located beneath the controls section in the codebook header. The "Show All Charts" button allows users to show all of the charts within the codebook on a single click and the "Hide All Charts" button allows users to hide all of the charts within the codebook on a single click. Charts can also be expanded or collapsed individually by clicking the grey arrow to the left of the variable name. There are configuration options to show or hide all charts by default.
  
 ## Loading Indicator
 This indicator appears when a user is grouping by a variable, highlighting, filtering, or manipulating the charts and the chart is processing the input. The indicator is intended to let the user know that the input has been received and the chart should update with the changes momentarily. 
@@ -76,6 +81,9 @@ Displayed under the row of filters, this statement provides the total number of 
  
 ## Variable Metadata
 Metadata is provided for each variable in bold text. This metadata includes the variable's name, type, and most frequent values. If the most frequent values for a variable are a tie, the top few are listed alphabetically. To the right of the metadata, there are the number of non-missing values, the number of missing values, and the number of unique values for categorical variables. Categorical variables will either be displayed as a horizontal or vertical bar chart. Categorical variables that contain 5 or fewer levels will be a horizontal bar chart and categorical variables with more than 5 levels will be rendered as a vertical bar chart. Continuous variables are summarized graphically using a combination histogram/boxplot. Continuous variables are also summarized tabularly using the mean, standard deviation, min, max, median, and quartiles. Labels for each variable name can also be added within the settings to display a user-defined label next to each variable name.
+
+## Standard variable axes
+When the user groups the data, continuous variables will obtains a checkbox titled "Standardize axes across panels?". Selecting this checkbox causes the range for the panels to conform to the same scale. Unselecting the checkbox causes each panel to yield an individual range for the data.
 
 ## Summarize by:
 Categorical variables can be summarized by rate or frequency. The default is to show the data by rate, which shows the data as a percentage. When the user selects to summarize the data by frequency, the data changes to counts.
@@ -100,6 +108,9 @@ Users can click on a column header and sort the data within a column in ascendin
 
 ### Pagination
 On the bottom of the page in the data listing, there is pagination and links to other pages of records. Each page defaults to show 25 records, so the pagination allows users to explore more data records than what is presented on the default page.
+
+## Chart Maker Tab
+This tab allows users to create custom charts to compare 2 variables from the loaded data set. The user can use the x-axis and y-axis drop-down menus to select any column from the data. Grouping by a variable will panel the charts automatically and add the variable options as labels to the charts. This chart maker supports 4 chart types that render automatically in repose to the type of variables selected by the user. When x and y are both continuous, a scatter plot is created; when x is continuous and y is categorical, a horizontal dot plot is created; when x is categorical and y is continuous, a vertical dot plot is created; when x and y are both categorical, a stacked bar chart is created along with a legend. Additionally, all highlighting done in the codebook is also reflected as orange data points in the charts created by the Chart Maker.
  
 ## Settings Tab
 The settings tab takes the user to another screen to view and edit the codebook settings. These settings include manipulating the ability to group by, filter by, and hide variable columns.
