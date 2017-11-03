@@ -23,6 +23,7 @@
   * Search for a term
   * Sort the data listing by clicking on the column header
   * View data in multiple pages using pagination
+  * Export the data listing to a .csv file
 * Create custom charts comparing 2 variables from the raw data set
 * Update the codebook settings
   * Update filters and groups columns
@@ -83,12 +84,12 @@ Displayed under the row of filters, this statement provides the total number of 
 Metadata is provided for each variable in bold text. This metadata includes the variable's name, type, and most frequent values. If the most frequent values for a variable are a tie, the top few are listed alphabetically. To the right of the metadata, there are the number of non-missing values, the number of missing values, and the number of unique values for categorical variables. Categorical variables will either be displayed as a horizontal or vertical bar chart. Categorical variables that contain 5 or fewer levels will be a horizontal bar chart and categorical variables with more than 5 levels will be rendered as a vertical bar chart. Continuous variables are summarized graphically using a combination histogram/boxplot. Continuous variables are also summarized tabularly using the mean, standard deviation, min, max, median, and quartiles. Labels for each variable name can also be added within the settings to display a user-defined label next to each variable name.
 
 ## Standard variable axes
-When the user groups the data, continuous variables will obtains a checkbox titled "Standardize axes across panels?". Selecting this checkbox causes the range for the panels to conform to the same scale. Unselecting the checkbox causes each panel to yield an individual range for the data.
+When the user groups the data, a checkbox titled "Standardize axes across panels?" will display for continuous variables. Selecting this checkbox causes the range for the panels to conform to the same scale. Unselecting the checkbox causes each panel to yield an individual range for the data.
 
-## Summarize by:
+## Summarize by
 Categorical variables can be summarized by rate or frequency. The default is to show the data by rate, which shows the data as a percentage. When the user selects to summarize the data by frequency, the data changes to counts.
 
-## Sort Levels:
+## Sort Levels
 Categorical variables with more than 5 levels will show the option to sort the levels alphabetically, in ascending, or in descending order. The default is to show the data in alphabetical order.
 
 ## Filter by Column Filters
@@ -100,14 +101,18 @@ By moving a mouse cursor over a continuous variable's bar in the chart, users ca
 ## Data Listing Tab
 The data listing tab takes the user to another screen to view the underlying data records in the codebook. The data captured here can be filtered and grouped like the codebook. 
  
-### Search box:
+### Search box
 This view allows the user to search for a specific term to locate it in the data. To initiate this feature, users can type text into the box and the entry automatically searches through the data listing and displays results with matching text. To return to the default view, the user can click in the search box and delete the entered text.
  
-### Sort using Column Header:
+### Sort using Column Header
 Users can click on a column header and sort the data within a column in ascending and descending order. The first time a user clicks the column header, the column is sorted in ascending order and a box appears above the data listing containing the variable name that has been selected and an arrow indicating the direction of the ordered data. When a user clicks the column header a second time, the data will be sorted in descending order and the direction of the arrow in the box above the data listing will change to match the new sort. The box containing the variable name can be closed out.
 
 ### Pagination
 On the bottom of the page in the data listing, there is pagination and links to other pages of records. Each page defaults to show 25 records, so the pagination allows users to explore more data records than what is presented on the default page.
+
+### Export Data
+
+Users can download the data as a CSV by clicking on the 'CSV' button located underneath the chart within the detailed view. The CSV file will contain all of the data if no filters have been utilized. If filters have been used, the CSV file will contain the resulting data. The file will also capture any sorting that has been initialized in the data. The CSV download will be named using the following convention: webchartsTableExport, date, and time.
 
 ## Chart Maker Tab
 This tab allows users to create custom charts to compare 2 variables from the loaded data set. The user can use the x-axis and y-axis drop-down menus to select any column from the data. Grouping by a variable will panel the charts automatically and add the variable options as labels to the charts. This chart maker supports 4 chart types that render automatically in repose to the type of variables selected by the user. When x and y are both continuous, a scatter plot is created; when x is continuous and y is categorical, a horizontal dot plot is created; when x is categorical and y is continuous, a vertical dot plot is created; when x and y are both categorical, a stacked bar chart is created along with a legend. Additionally, all highlighting done in the codebook is also reflected as orange data points in the charts created by the Chart Maker.
