@@ -43,7 +43,7 @@ The header also displays the number of columns being summarized in the codebook.
 The codebook has navigation tabs so the user can access the codebook, data listing, chart maker, and settings views. When less than 2 tabs are available to a user, the navigation tabs will be automatically hidden. Additional settings can be applied to create custom labels for the tabs in this chart.
 
 ## Controls Header
-The controls header is located at the top of the controls panel, underneath the navigation tabs. This header includes the title "Controls" to explain the content include below it.
+The controls header is located at the top of the controls panel, underneath the navigation tabs. This header includes the title "Controls" to explain the content included below it.
 
 ## Total Data Rows Shown
 The header also displays the number of rows being summarized in the codebook. The statement provides the total number of data set rows shown in the codebook in integers as well as percentages of to one decimal place. In the default view, all row data is included in the codebook, or 100%. When filters are used, the data shown in the codebook is manipulated and the number of data set rows shown at the top of the page may increase or decrease, depending on the variable selected. 
