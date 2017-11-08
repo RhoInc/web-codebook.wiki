@@ -216,6 +216,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Change the input on the data filters, confirm that the listing updates
 * Click a column header to confirm that it sorts the data values
 * Click the “x” on the sorted column name box and confirm that the box disappears
+* Confirm that selecting the CSV export button allows the user to download a CSV of the data shown
 * Confirm pagination is listed at the bottom of the page and the page links work
 * Type a value into the search box and confirm that the data listing updates
 * Delete the entered value from the search bar and confirm that the data listing resets
