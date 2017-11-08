@@ -1,24 +1,29 @@
-The most straightforward way to customize a codebook is by using a settings object whose properties describe the chart's behavior and appearance. Parameters for the `settings` object are described in detail below. All defaults can be over-written by users when creating a codebook. 
+The most straightforward way to customize a codebook is by using a settings object whose properties describe the chart's behavior and appearance.
+Parameters for the `settings` object are described in detail below.
+All defaults can be over-written by users when creating a codebook.
 
 # settings
 
 `object`
 
-an object passed to `webcodebook.createCodebook()` (or it's alias `webcodebook.createChart()`) which controls the settings and appearance of the output. 
+an object passed to `webcodebook.createCodebook()` (or its alias `webcodebook.createChart()`) which controls the settings and appearance of the output.
 
 ## settings.dataName
 
 `character`
 
-A short description of the data set used in the title section. Added in V1.2.
+Added in V1.2.
+A short description of the data set used in the title section.
 
 **default:** `null`
 
 ## settings.filters
 
-`array` or `character`
+`array`
 
-Specifies which data columns should be used to create filters. For example, `filters:["Sex","Age", "Site"]` would create filters for the 3 specified variables. If no values are specified (as is the default), filters are created using the `autofilters` setting described below. 
+Specifies which data columns should be used to create filters.
+For example, `filters:["Sex","Age", "Site"]` would create filters for the 3 specified variables.
+If no values are specified (as is the default), filters are created using the `autofilters` setting described below.
 
 **default:** `[]`
 
@@ -26,15 +31,18 @@ Specifies which data columns should be used to create filters. For example, `fil
 
 `number`
 
-__Ignored when `settings.filters` is specified__. When no `filters` are specified by the user,  filters are created for all categorical variables with least 2 unique levels, but no more than `setting.autofilter` unique levels. So, by default filters are created for categorical variables with 2-10 levels.
+__Ignored when `settings.filters` is specified__.
+When no `filters` are specified by the user,  filters are created for all categorical variables with least 2 unique levels, but no more than `setting.autofilter` unique levels.
+So, by default filters are created for categorical variables with 2-10 levels.
 
 **default:** `10`
 
 ## settings.groups
 
-`array` or `character`
+`array`
 
-Specifies which data columns should be included in the "group by" drop down. If no values are specified (as is the default), the dropdown is populated using the `autogroups` setting described below. 
+Specifies which data columns should be included in the "group by" drop down.
+If no values are specified (as is the default), the dropdown is populated using the `autogroups` setting described below.
 
 **default:** `[]`
 
@@ -42,7 +50,9 @@ Specifies which data columns should be included in the "group by" drop down. If 
 
 `number`
 
-__Ignored when `settings.groups` is specified__. When no `groups` are specified by the user,  the group dropdown is populated with all categorical variables with least 2 unique levels, but no more than than `setting.autogroup` unique levels. So, by default, the group dropdown includes categorical variables with 2-5 levels.
+__Ignored when `settings.groups` is specified__.
+When no `groups` are specified by the user,  the group dropdown is populated with all categorical variables with least 2 unique levels, but no more than than `setting.autogroup` unique levels.
+So, by default, the group dropdown includes categorical variables with 2-5 levels.
 
 **default:** `5`
 
@@ -50,7 +60,7 @@ __Ignored when `settings.groups` is specified__. When no `groups` are specified 
 
 `boolean`
 
-Specifies whether the number of bins for each continuous variable should be calculated using the [Freedman-Diaconis rule](https://en.wikipedia.org/wiki/Freedman%E2%80%93Diaconis_rule) or whether a set number of bins (established in `settings.nBins`) should be used for all variables. 
+Specifies whether the number of bins for each continuous variable should be calculated using the [Freedman-Diaconis rule](https://en.wikipedia.org/wiki/Freedman%E2%80%93Diaconis_rule) or whether a set number of bins (established in `settings.nBins`) should be used for all variables.
 
 **default:** `true`
 
@@ -58,7 +68,8 @@ Specifies whether the number of bins for each continuous variable should be calc
 
 `number`
 
-__Ignored when `settings.autobins` is set to true.__ Specifies the number of bins used in each histogram. 
+__Ignored when `settings.autobins` is set to true.__
+Specifies the number of bins used in each histogram.
 
 **default:** `100`
 
@@ -66,7 +77,7 @@ __Ignored when `settings.autobins` is set to true.__ Specifies the number of bin
 
 `number`
 
-Specifies the number of levels in a categorical variable above which the vertical bar chart renderer should be used instead the horizontal bar chart renderer. 
+Specifies the number of levels in a categorical variable above which the vertical bar chart renderer should be used instead the horizontal bar chart renderer.
 
 **default:** `5`
 
@@ -74,7 +85,8 @@ Specifies the number of levels in a categorical variable above which the vertica
 
 `character`
 
-Added in v1.1. Sets control visibility on initial load, with the following valid options: 
+Added in v1.1.
+Sets control visibility on initial load, with the following valid options:
 - `"visible"` - filters are visible, filter toggle is visible
 - `"minimized"` - filters are hidden, filter toggle is visible
 - `"hidden"` - filters are hidden, filter toggle is hidden (must be set by user when creating the codebook)
@@ -85,7 +97,8 @@ Added in v1.1. Sets control visibility on initial load, with the following valid
 
 `character`
 
-Added in v1.3. Sets visibility for codebook charts on initial load, with the following valid options: 
+Added in v1.3.
+Sets visibility for codebook charts on initial load, with the following valid options:
 - `"visible"` - charts are visible, chart toggle is visible
 - `"minimized"` - charts are hidden, chart toggle is visible
 - `"hidden"` - charts are hidden, chart toggle is hidden
@@ -96,29 +109,37 @@ Added in v1.3. Sets visibility for codebook charts on initial load, with the fol
 
 `array` of `character` or `object`
 
-Sets tabs to be included in the codebook. The simplest way to specify tabs is via an array of strings. Valid options are as follows (others are ignored):
-- `"codebook"`  
-- `"listing"` 
+Sets tabs to be included in the codebook.
+The simplest way to specify tabs is via an array of strings.
+Valid options are as follows (others are ignored):
+- `"codebook"`
+- `"listing"`
+- `"chartMaker"` (added in v1.3)
 - `"settings"`
-- `"files"` (recommended use on in conjunction with [`explorer`](https://github.com/RhoInc/web-codebook/wiki/Explorer-Configuration) functionality)  
+- `"files"` (recommended use on in conjunction with [`explorer`](https://github.com/RhoInc/web-codebook/wiki/Explorer-Configuration) functionality)
 
-Alternatively, users can specify an array of objects to customize the `label` and `instructions` components of the tabs. The `key` parameter of the object should match the text string described above. Other object labels will overwrite the default behavior specified in [this file](https://github.com/RhoInc/web-codebook/blob/master/src/codebook/nav/availableTabs.js). For example, this array would show the codebook and settings tabs only, with a custom label for settings: `{"tabs":["codebook",{key:"settings", label:"Customize Settings"}]}`. 
+Alternatively, users can specify an array of objects to customize the `label` and `instructions` components of the tabs.
+The `key` parameter of the object should match the text string described above.
+Other object labels will overwrite the default behavior specified in [this file](https://github.com/RhoInc/web-codebook/blob/master/src/codebook/nav/availableTabs.js). For example, this array would show the codebook and settings tabs only, with a custom label for settings: `{"tabs":["codebook",{key:"settings", label:"Customize Settings"}]}`.
 
-**default:** `["codebook","listing","settings"]`
+**default:** `["codebook","listing","chartMaker","settings"]`
 
 ## settings.defaultTab
 
 `character`
 
-Added in v1.1. Specify which tab to be shown on initial load from values in `settings.tabs`.
+Added in v1.1.
+Specify which tab to be shown on initial load from values in `settings.tabs`.
 
-**default:** First value in `settings.tabs`. 
+**default:** First value in `settings.tabs`.
 
 ## settings.hiddenVariables
 
 `array` of `variable`
 
-Added in v1.1. Specifies a list of variables for whom no summary rows, filters or group selections will be displayed. Any variable names included in the array that are not found in the raw data will be silently ignored. 
+Added in v1.1.
+Specifies a list of variables for whom no summary rows, filters or group selections will be displayed.
+Any variable names included in the array that are not found in the raw data will be silently ignored.
 
 **default:** `[]`
 
@@ -126,24 +147,30 @@ Added in v1.1. Specifies a list of variables for whom no summary rows, filters o
 
 `array` of `object`s
 
-Added in v1.2.0. Each object in the array provides metadata for the columns in the loaded data. `value_col` (required) and `label` (optional) have special meanings described below. All other key/value pairs are simply reported as provided in the "Meta" section header view on the "Summary Table" tab. 
+Added in v1.2.
+Each object in the array provides metadata for the columns in the loaded data.
+`value_col` (required) and `label` (optional) have special meanings described below.
+All other key/value pairs are simply reported as provided in the "Meta" section header view on the "Summary Table" tab.
 
 **default:** `[]`
 
 ### meta[].value_col
 
-`string` __required__ 
+`string` __required__
 
-A string matching a column in the dataset. `meta` objects with no matching `data` column are ignored. 
+A string matching a column in the dataset.
+`meta` objects with no matching `data` column are ignored.
 
 ### meta[].label __optional__
 
-If a `label` parameter is provided, it is included in the `settings.variableLabels` array described below. Labels defined `settings.meta` can be overwritten by a second label is provided in `settings.variableLabels`. 
+If a `label` parameter is provided, it is included in the `settings.variableLabels` array described below.
+Labels defined `settings.meta` can be overwritten by a second label is provided in `settings.variableLabels`.
 
 ## settings.variableLabels
 
 `array` of `object`s
 
-Added in v1.1. Specifies a list of `value_col`/`label` objects whose `label` value propagates to group options, filter labels, summary row titles, grouped chart titles, and data listing headers
+Added in v1.1.
+Specifies a list of `value_col`/`label` objects whose `label` value propagates to group options, filter labels, summary row titles, grouped chart titles, and data listing headers
 
 **default:** `[]`
