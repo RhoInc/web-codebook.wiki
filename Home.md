@@ -1,28 +1,11 @@
 # Overview
 
-The web codebook is a javascript library that provides a concise summary of every variable in a dataset. The codebook includes interactive features such as real-time filters and requires minimal user configuration.
- [Click here for a live demo](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html). When the page loads, the user sees a "codebook" providing a graphical data summary for each data column:
+The web codebook is a javascript library that provides a concise summary of every variable in a dataset. See the project [readme](https://github.com/RhoInc/web-codebook/blob/master/README.md) for a non-technical overview of the tool, or [click here](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html) to try a working example. 
 
-![Codebook - Charts](https://github.com/RhoInc/web-codebook/wiki/img/codebook_charts.png)
+## Wiki Pages 
+- [Interactive Example](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
+- [Configuration](https://github.com/RhoInc/web-codebook/wiki/Codebook-Configuration) 
+- [API](https://github.com/RhoInc/web-codebook/wiki/API)
+- [Technical Documentation](https://github.com/RhoInc/web-codebook/wiki/Technical-Documentation) 
+- [Data Guidelines](https://github.com/RhoInc/web-codebook/wiki/Data-Guidelines)
 
-The user can also see a searchable, sortable data table:  
-
-![Codebook - Table](https://github.com/RhoInc/web-codebook/wiki/img/codebook_data.png)
-
-## Background
-
-The web-codebook is inspired Frank Harrell's excellent `summarize` method from the [hmisc R package](https://cran.r-project.org/web/packages/Hmisc/Hmisc.pdf). `summarize` creates concise data summaries with minimal user configuration. Further, Agustin Calatroni ([link](http://graphics.rhoworld.com/pubs/SCT2007_Calatroni.pdf)) and Shane Rosanbalm ([link](https://github.com/RhoInc/sas-codebook)) have created SAS data summary methods at Rho in recent years.  Our goal here is to create a web-based data summary that uses the same general principles (concise data display, minimal configuration), but with added interactivity (filters, paneled displays, data listings) that is not possible in the static displays created by hmisc or in SAS. 
-
-## Typical Usage
-Generally speaking, no configuration is needed to create a web-codebook. Just [load a json data set](https://github.com/RhoInc/web-codebook/wiki/Data-Guidelines) and the tool will automatically create a user interface (filters, etc.) based on the data set loaded. Initialize the chart like so: 
-
-```javascript
-webcodebook.createChart('#chartLocation', {}).init(data);
-```
-
-See the [API](https://github.com/RhoInc/web-codebook/wiki/API) and [configuration](https://github.com/RhoInc/web-codebook/wiki/Codebook-Configuration) pages for more details about custom configurations. 
-
-## Example
-- [Default Codebook](https://rhoinc.github.io/viz-library/examples/0009-web-codebook-demo/example.html)
-- [Customized Codebook]() _coming soon_
-- [Multi-file Explorer]() _coming soon_
