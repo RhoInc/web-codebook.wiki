@@ -6,7 +6,7 @@ All defaults can be over-written by users when creating a codebook.
 
 `object`
 
-an object passed to `webcodebook.createCodebook()` (or its alias `webcodebook.createChart()`) which controls the settings and appearance of the output.
+An object passed to `webcodebook.createCodebook()` (or its alias `webcodebook.createChart()`) which controls the settings and appearance of the output.
 
 ## settings.dataName
 
@@ -22,7 +22,7 @@ A short description of the data set used in the title section.
 `array`
 
 Specifies which data columns should be used to create filters.
-For example, `filters:["Sex","Age", "Site"]` would create filters for the 3 specified variables.
+For example, `filters:["Sex", "Age", "Site"]` would create filters for the 3 specified variables.
 If no values are specified (as is the default), filters are created using the `autofilters` setting described below.
 
 **default:** `[]`
@@ -32,7 +32,7 @@ If no values are specified (as is the default), filters are created using the `a
 `number`
 
 __Ignored when `settings.filters` is specified__.
-When no `filters` are specified by the user,  filters are created for all categorical variables with least 2 unique levels, but no more than `setting.autofilter` unique levels.
+When no `filters` are specified by the user,  filters are created for all categorical variables with least 2 unique levels, but no more than `settings.autofilter` unique levels.
 So, by default filters are created for categorical variables with 2-10 levels.
 
 **default:** `10`
@@ -51,7 +51,7 @@ If no values are specified (as is the default), the dropdown is populated using 
 `number`
 
 __Ignored when `settings.groups` is specified__.
-When no `groups` are specified by the user,  the group dropdown is populated with all categorical variables with least 2 unique levels, but no more than than `setting.autogroup` unique levels.
+When no `groups` are specified by the user,  the group dropdown is populated with all categorical variables with least 2 unique levels, but no more than `setting.autogroups` unique levels.
 So, by default, the group dropdown includes categorical variables with 2-5 levels.
 
 **default:** `5`
