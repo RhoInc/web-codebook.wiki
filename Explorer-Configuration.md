@@ -34,7 +34,7 @@ The location of a csv file to be parsed using `d3.csv()` and then used to create
  
 `array` of `object`
 
-JSON content for the file formatted as one object per row with one key per column (like the output of `d3.csv()`. If json content is provided, the `files[].path` is ignored. Added in v1.3. 
+JSON content for the file formatted as one object per row with one key per column (like the output of `d3.csv()`. If JSON content is provided, the `files[].path` is ignored. Added in v1.3. 
 
 **default:** `null`
 
