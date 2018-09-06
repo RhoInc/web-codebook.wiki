@@ -84,3 +84,12 @@ Added in v1.2. Metadata objects passed to the codebook [`settings.meta` paramete
 `string` __required__
 
 Parameter specifying the file for the metadata item matching `settings.files[config.labelColumn]`. 
+
+
+## settings.fileLoader
+
+`boolean` 
+
+Specifies whether to add a control that allows users to add local files at the top of the files tab. Added in v1.5. 
+
+**default:** `false`
