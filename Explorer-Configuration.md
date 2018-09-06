@@ -21,7 +21,8 @@ An array of objects describing files and settings used to create `codebook` obje
 
 A settings file appropriate for `webcodebook.createCodebook()`. See config documentation [here](https://github.com/RhoInc/web-codebook/wiki/Codebook-Configuration).
 
-**default:** `{}`
+**default:** `explorer.settings.defaultCodebookSettings` (which defaults to `{}`)
+ 
 ### files[].path
 
 `string` 
@@ -45,6 +46,14 @@ JSON content for the file formatted as one object per row with one key per colum
 Specifies a property for objects in the `settings.files[]` array to be used as the label in listing on the "Files" tab. The label column is highlighted and triggers the creation of a new codebook for the given file when clicked. 
 
 **default:** The first key in the first `settings.files[]` object is used. 
+
+## settings.defaultCodebookSettings 
+
+`object`
+
+A valid [configuration for a `codebook` object](https://github.com/RhoInc/web-codebook/wiki/Configuration)
+
+**default:** `{}`
 
 ## settings.ignoredColumns
 
