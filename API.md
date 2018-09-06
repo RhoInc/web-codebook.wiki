@@ -27,7 +27,7 @@ Added in v1.2. Function to add a callback to a `codebook`. Should be called befo
 
 | Param | Type | Description |
 | --- | --- | --- |
-| event | `string` | event specifying when the function should be run.  Valid events are "before" and "after"|
+| event | `string` | event specifying when the function should be run.  Valid events are "init" and "complete"|
 | function | `function` | function to be called. Function's context (`this`) is the codebook object itself  |
 
 ## webcodebook.createExplorer(element, config)
@@ -42,6 +42,14 @@ a factory to create a codebook explorer. The codebook explorer allows users to p
 
 ## explorer.addFiles(files)
 A function that adds additional files to an existing explorer. `files` should follow the guidelines specified [here](https://github.com/RhoInc/web-codebook/wiki/Explorer-Configuration#settingsfiles). Added in v1.3.
+
+## explorer.on(event,function)
+Added in v1.5. Function to add a callback to an `explorer`. Should be called before `explorer.init()`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| event | `string` | event specifying when the function should be run.  Valid events are "init", "fileAdd" and "change"|
+| function | `function` | function to be called. Function's context (`this`) is the codebook object itself  |
 
 ## webcodebook.charts
 An object containing references to the code used to create the 4 custom chart types used in the web codebook: 
