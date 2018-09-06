@@ -51,7 +51,7 @@ Specifies a property for objects in the `settings.files[]` array to be used as t
 
 `object`
 
-A valid [configuration for a `codebook` object](https://github.com/RhoInc/web-codebook/wiki/Configuration)
+A valid [configuration](https://github.com/RhoInc/web-codebook/wiki/Configuration) for a `codebook` object. Added in v1.5.
 
 **default:** `{}`
 
