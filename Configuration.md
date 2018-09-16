@@ -172,7 +172,7 @@ Labels defined `settings.meta` can be overwritten by a second label is provided 
 
 `string` __optional__
 
-If `meta[].type` is specified, the column is treated as either `categorical` or `numeric` (the 2 valid options). When `type` is not specified, it is determined algorithmically. Option added in v1.5. 
+If `meta[].type` is specified, the column is treated as either "categorical" or "continuous" (the 2 valid options). When `type` is not specified (or an invalid entry is given), the column's type is determined algorithmically. Option added in v1.5. 
 
 ## settings.variableLabels
 
