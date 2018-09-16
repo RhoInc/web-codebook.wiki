@@ -161,10 +161,18 @@ All other key/value pairs are simply reported as provided in the "Meta" section 
 A string matching a column in the dataset.
 `meta` objects with no matching `data` column are ignored.
 
-### meta[].label __optional__
+### meta[].label 
+
+`string` __optional__
 
 If a `label` parameter is provided, it is included in the `settings.variableLabels` array described below.
 Labels defined `settings.meta` can be overwritten by a second label is provided in `settings.variableLabels`.
+
+### meta[].type 
+
+`string` __optional__
+
+If `meta[].type` is specified, the column is treated as either `categorical` or `numeric` (the 2 valid options). When `type` is not specified, it is determined algorithmically. Option added in v1.5. 
 
 ## settings.variableLabels
 
