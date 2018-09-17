@@ -172,13 +172,20 @@ Labels defined `settings.meta` can be overwritten by a second label is provided 
 
 `string` __optional__
 
-If `meta[].type` is specified, the column is treated as either "categorical" or "continuous" (the 2 valid options). When `type` is not specified (or an invalid entry is given), the column's type is determined algorithmically. Option added in v1.5. 
+Added in v1.6. If `meta[].type` is specified, the column is treated as either "categorical" or "continuous" (the 2 valid options). Types defined `settings.meta` can be overwritten by a second type provided in `settings.variableTypes`. When `type` is not specified in either location (or an invalid entry is given), the column's type is determined algorithmically. 
 
 ## settings.variableLabels
 
 `array` of `object`s
 
-Added in v1.1.
-Specifies a list of `value_col`/`label` objects whose `label` value propagates to group options, filter labels, summary row titles, grouped chart titles, and data listing headers
+Added in v1.1. Specifies a list of `value_col`/`label` objects whose `label` value propagates to group options, filter labels, summary row titles, grouped chart titles, and data listing headers
+
+**default:** `[]`
+
+## settings.variableTypes
+
+`array` of `object`s
+
+Added in v1.6. Specifies a list of `value_col`/`type` objects whose `type` value determines whether the column is treated as "continuous" or "categorical" (the 2 valid options). When `type` is not specified either here or in the `congfig.meta` object as described above (or an invalid entry is given), the column's type is determined algorithmically. 
 
 **default:** `[]`
