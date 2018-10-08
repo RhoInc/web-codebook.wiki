@@ -204,4 +204,4 @@ Added in v1.6. Specifies whether whitespace should be considered missing. When `
 
 An array of values that are be considered missing. 
 
-**default**: `[null, NaN]`
+**default**: `[null, NaN, undefined]`
