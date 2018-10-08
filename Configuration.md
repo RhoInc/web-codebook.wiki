@@ -189,3 +189,19 @@ Added in v1.1. Specifies a list of `value_col`/`label` objects whose `label` val
 Added in v1.6. Specifies a list of `value_col`/`type` objects whose `type` value determines whether the column is treated as "continuous" or "categorical" (the 2 valid options). When `type` is not specified either here or in the `congfig.meta` object as described above (or an invalid entry is given), the column's type is determined algorithmically. 
 
 **default:** `[]`
+
+## settings.whiteSpaceAsMissing
+
+`boolean`
+
+Added in v1.6. Specifies whether whitespace should be considered missing. When `true` values matching the following regular expression are flagged as missing: `/^\s*$/`
+
+**default:** true
+
+## settings.missingValues
+
+`array`
+
+An array of values that are be considered missing. 
+
+**default**: `[null, NaN]`
