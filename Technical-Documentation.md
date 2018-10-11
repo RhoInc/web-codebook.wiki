@@ -132,6 +132,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that the following settings hide all charts on initial load: {"chartVisibility":"minimized"}
 * Confirm that the following settings show all charts on initial load: {"chartVisibility":"visible"}
 * Confirm that the following settings remove all charts on initial load: {"chartVisibility":"hidden"}
+* Confirm that explorer test page loads as expected for dev branch (https://rawgit.com/RhoInc/web-codebook/v1.6.0-dev/test-page/explorer.html)
 
 ### Navigation
 * Confirm that the codebook has a title in the following format (myFileName Codebook) using the following settings: {"dataName":"myFileName"}
@@ -164,6 +165,13 @@ The files table takes users to another screen to view files that can be loaded i
 * Expand variable rows by clicking on the grey arrow beside the variable ID
 * Collapse variable rows by clicking on the grey arrow beside the variable ID
 * Confirm column metadata is displaying to the right of each bar using project 264
+* Confirm that SITEID renders as categorical by default
+* Change variableTypes for SITEID to continuous using CAT - confirm that the continuous chart is rendered in the codebook tab. Change it back to cagetorical, and confirm that it displays the categorical chart.
+* Set the variableType for SITEID to 'continuous' and then 'categorical' using the meta parameter and confirm the correct chart renders. Use these text settings: (See the example under Test Notes here https://github.com/RhoInc/web-codebook/issues/128)
+* Confirm that "variableType" takes precedence over "meta", try the various combinations of "continuous" and "categorical" and confirm the chart renders as expected: (See the example under Test Notes here https://github.com/RhoInc/web-codebook/issues/128)
+* Confirm that continuous variables are marked with a "#" and categorical variables are not. 
+* Change the type of some variables in the settings tab and confirm that the "#" appears/disappears as expected.
+* Confirm that changing a character variable (like "RACE") to "continuous", and confirm that all values are given as missing.
 
 ### Chart Displays
 * Confirm that horizontal bar charts are being displayed for categorical variables with 5 or fewer levels. Confirm that these charts display an x-axis
@@ -182,6 +190,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Change the input on the data filters, confirm the chart updates
 * Confirm that manipulating the filters prompts the loading indicator to appear
 * Confirm that an error message displays if you filter the data down to values that do not match any data points
+* Confirm using the settings tab to toggle between "continuous" and "categorical" type for various columns. Make sure that the chart type updates and the codebook view generally functions as expected.
 
 ### Highlighting
 * Confirm that clicking on a bar highlights a subset of the data in orange highlight
@@ -207,6 +216,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Hover over a histogram to confirm it displays metadata (n and range)
 * Hover over a histogram's value metadata to confirm that the "..." displays the number of values shown
 * Hover over a box plot under a histogram to confirm it displays metadata (n, mean, SD, and/or quartile)
+* Confirm that mousing over the "100% missing" text and confirm that the missing values are listed in the tooltip.
 
 ### Data Listing
 * Confirm that the “Show All Charts” and “Hide All Charts” buttons are not available in the data listing
