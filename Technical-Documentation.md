@@ -173,6 +173,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Change the type of some variables in the settings tab and confirm that the "#" appears/disappears as expected.
 * Confirm that changing a character variable (like "RACE") to "continuous", and confirm that all values are given as missing.
 * Confirm that missing values are no longer counted as a unique level for categorical variables. For example, AESEQ in the default ADAE data set in CAT should have 5 unique levels (not 6).
+* Confirm that non-numeric variables are treated as missing when type is set to "continuous". This can be tested on any data set in CAT by toggling a character variable ("RACE", "SEX", etc) to a type of "continuous" on the settings page.
 
 ### Chart Displays
 * Confirm that horizontal bar charts are being displayed for categorical variables with 5 or fewer levels. Confirm that these charts display an x-axis
@@ -192,6 +193,8 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that manipulating the filters prompts the loading indicator to appear
 * Confirm that an error message displays if you filter the data down to values that do not match any data points
 * Confirm using the settings tab to toggle between "continuous" and "categorical" type for various columns. Make sure that the chart type updates and the codebook view generally functions as expected.
+* Confirm that filters that include missing values now show "[No Value Provided]" instead of just an empty string, and that the filters still work as expected. This can be seen for several filters (AESER, AEONGO) with the default data set in CAT.
+* Confirm that the "group by" control is hidden when no grouping variables are available. This can be tested on any data set by going to the settings tab and unchecking all group variables.
 
 ### Highlighting
 * Confirm that clicking on a bar highlights a subset of the data in orange highlight
@@ -247,6 +250,12 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that unchecking a box under “Group” within the “Settings” removes the column variable from the list of options in the “Group by” drop-down
 * Confirm that adding a label for a variable name displays a label next to the variable name in the codebook
 * Confirm that the label also appears in the data listing tab when hovering over the variable name 
+* Set whiteSpaceAsMissing to false and confirm that empty strings are no longer treated as missing for categorical variables. In the default data set, % missing should go to 0 for all categorical variables
+* Set whiteSpaceAsMissing to false and confirm that empty strings are still treated as missing for continuous variables
+* Confirm that "M" is treated as missing for "SEX" when using the following text settings: 
+{
+    "missingValues": ["M"]
+}
 
 ### Files Tab
 * Confirm files tab appears and shows a list of available files
