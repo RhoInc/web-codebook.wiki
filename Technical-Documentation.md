@@ -172,6 +172,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that continuous variables are marked with a "#" and categorical variables are not. 
 * Change the type of some variables in the settings tab and confirm that the "#" appears/disappears as expected.
 * Confirm that changing a character variable (like "RACE") to "continuous", and confirm that all values are given as missing.
+* Confirm that missing values are no longer counted as a unique level for categorical variables. For example, AESEQ in the default ADAE data set in CAT should have 5 unique levels (not 6).
 
 ### Chart Displays
 * Confirm that horizontal bar charts are being displayed for categorical variables with 5 or fewer levels. Confirm that these charts display an x-axis
