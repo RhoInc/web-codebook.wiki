@@ -137,7 +137,7 @@ The files table takes users to another screen to view files that can be loaded i
 ### Navigation
 * Confirm that the codebook has a title in the following format (myFileName Codebook) using the following settings: {"dataName":"myFileName"}
 * Confirm that the number and percentage of columns in the header is displaying correctly
-* Confirm that the codebook has the following navigation options: codebook, data listing, chart maker, and settings
+* Confirm that the codebook has the following navigation options: codebook, data listing, charts, and settings (icon)
 * Confirm that using the following settings removes the navigation when fewer than 2 tabs are rendered: {"tabs":["codebook"]}
 * Confirm that using the following settings produces a tab with a custom label: {
   "tabs":[
