@@ -155,16 +155,9 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that clicking “Hide all charts” closes each variable’s chart
 
 ### Variable Metadata
-* Confirm that there is a drop-down for header details in the codebook header with the following options: "Stats", "Meta", "Values", "None"
-* Confirm that selecting "Stats" as the header detail shows "N", "n", "Missing", and "Unique" for each categorical variable
-* Confirm that selecting "Stats" as the header detail shows "N", "n", "Missing", "mean", "SD", and "median" for each continuous variable
-* Confirm that selecting "Meta" as the header detail shows the variable’s type (categorical or continuous)  
-* Confirm that selecting "Values" shows the most frequent values in the data set
-* Confirm that selecting "None" removes the metadata from each variable
-* Confirm that there is a drop-down for header details in each row with the following options: "Stats", "Meta", "Values", "None" and they work as expected
+
 * Expand variable rows by clicking on the grey arrow beside the variable ID
 * Collapse variable rows by clicking on the grey arrow beside the variable ID
-* Confirm column metadata is displaying to the right of each bar using project 264
 * Confirm that SITEID renders as categorical by default
 * Change variableTypes for SITEID to continuous using CAT - confirm that the continuous chart is rendered in the codebook tab. Change it back to cagetorical, and confirm that it displays the categorical chart.
 * Set the variableType for SITEID to 'continuous' and then 'categorical' using the meta parameter and confirm the correct chart renders. Use these text settings: (See the example under Test Notes here https://github.com/RhoInc/web-codebook/issues/128)
