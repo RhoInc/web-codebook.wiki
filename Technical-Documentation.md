@@ -204,7 +204,6 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that changing a setting on the settings page resets the highlight
 * Confirm that changing the value in the “Summarize by” drop-down for a chart does not remove the highlighting
 * Confirm that changing the value in the “Sort levels” drop-down for a chart does not remove the highlighting  
-* Confirm that changing the value in the “Header Details” drop-down for a chart or the set of charts does not remove the highlighting
 
 ### Hover
 * Hover over a vertical bar to confirm it displays metadata (n and an additional variable)
