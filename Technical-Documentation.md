@@ -162,7 +162,10 @@ The files table takes users to another screen to view files that can be loaded i
 * Change variableTypes for SITEID to continuous using CAT - confirm that the continuous chart is rendered in the codebook tab. Change it back to cagetorical, and confirm that it displays the categorical chart.
 * Set the variableType for SITEID to 'continuous' and then 'categorical' using the meta parameter and confirm the correct chart renders. Use these text settings: (See the example under Test Notes here https://github.com/RhoInc/web-codebook/issues/128)
 * Confirm that "variableType" takes precedence over "meta", try the various combinations of "continuous" and "categorical" and confirm the chart renders as expected: (See the example under Test Notes here https://github.com/RhoInc/web-codebook/issues/128)
-* Confirm that continuous variables are marked with a "#" and categorical variables are not. 
+* Confirm that continuous variables are marked with a "#", categorical variables (with unique levels <= config.maxLevels) are marked with "cat" and categorical variables (with unique levels > config.maxLevels) are marked as 'abc' indicating a character variable. 
+* Change the maxLevels option using CAT (e.g. settings of `{maxLevels:10}`) and confirm that the type indicator updates as expected. 
+* Open a character variable and confirm that no chart is drawn until the link is clicked, at which time a vertical bar chart is drawn. 
+* Confirm that character variable displays work when a group variable is selected.
 * Change the type of some variables in the settings tab and confirm that the "#" appears/disappears as expected.
 * Confirm that changing a character variable (like "RACE") to "continuous", and confirm that all values are given as missing.
 * Confirm that missing values are no longer counted as a unique level for categorical variables. For example, AESEQ in the default ADAE data set in CAT should have 5 unique levels (not 6).
@@ -174,6 +177,7 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that the "Summarize by" drop-down is working correctly for categorical variables and offers the options: "rate" and "frequency"
 * Confirm that the “Sort levels” drop-down is working correctly for vertical bar charts and offers the options: “Alphabetical”, “Ascending”, and “Descending”
 * Confirm that a histogram chart renders for continuous variables
+* Confirm that outliers are in the box plot for continuous charts  lots of outliers (n>100). Message should be printed in console (e.g. `clinical-trials/sdtm/lb.csv` in CAT)
 
 #### Filters and Controls
 * Confirm that all chart types are behaving as expected when using the “Group by” control
