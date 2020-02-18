@@ -151,8 +151,8 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that selecting the "Hide" button to the right of "Codebook Controls" hides the controls menu
 * Confirm that selecting the "Show" button to the right of "Codebook Controls" shows the controls menu
 * Confirm that there is a text explanation for the tab’s functionality 
-* Confirm that clicking “Show all charts” opens a chart for each variable
-* Confirm that clicking “Hide all charts” closes each variable’s chart
+* Confirm that clicking “Show All Details” opens a chart for each variable
+* Confirm that clicking “Hide All Details” closes each variable’s chart
 
 ### Variable Metadata
 
