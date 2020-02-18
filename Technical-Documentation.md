@@ -132,7 +132,6 @@ The files table takes users to another screen to view files that can be loaded i
 * Confirm that the following settings hide all charts on initial load: {"chartVisibility":"minimized"}
 * Confirm that the following settings show all charts on initial load: {"chartVisibility":"visible"}
 * Confirm that the following settings remove all charts on initial load: {"chartVisibility":"hidden"}
-* Confirm that explorer test page loads as expected for dev branch (https://rawgit.com/RhoInc/web-codebook/v1.6.0-dev/test-page/explorer.html)
 
 ### Navigation
 * Confirm that the codebook has a title in the following format (myFileName Codebook) using the following settings: {"dataName":"myFileName"}
