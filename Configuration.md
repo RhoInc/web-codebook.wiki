@@ -81,6 +81,14 @@ Specifies the number of levels in a categorical variable above which the vertica
 
 **default:** `5`
 
+## settings.maxLevels
+
+`number`
+
+Added in v1.7. Specifies the number of levels above which the column is considered to be a character variable (as opposed to categorical). No bar chart is drawn by default for character variables, but can be requested by a user with a button push.
+
+**default:** `100`
+
 ## settings.controlVisibility
 
 `character`
